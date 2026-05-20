@@ -1,0 +1,7 @@
+streamlit
+opencv-python-headless
+deepface
+psycopg2-binary
+pandas
+numpy
+tf-keras
